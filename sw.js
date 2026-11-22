@@ -2,7 +2,7 @@
    الصفحة: من الشبكة أولًا (تصل التحديثات فورًا) ثم من النسخة المحفوظة عند انقطاع الاتصال.
    الصور والخطوط: من النسخة المحفوظة أولًا بلا أي طلب في الزيارات التالية.
    عند تغيير أي صورة غيّر رقم الإصدار في CACHE حتى يحصل اللاعبون على الجديدة. */
-const CACHE = 'hitmouse-v1';
+const CACHE = 'hitmouse-v2';
 const PRECACHE = [
   './',
   'index.html',
@@ -12,6 +12,7 @@ const PRECACHE = [
   'images/bg.webp',
   'images/board.webp',
   'images/logo.webp',
+  'images/dev-logo.png', 'images/dev-logo-white.png',
   'images/villains.webp',
   'images/cat-full.webp',
   'images/bunny-full.webp',
